@@ -54,7 +54,7 @@
       "id": "grammar",
       "type": "lexicon",
       "path": "Grammar.lexicon.zip",
-      "name": "Grammar",
+      "name": "Grammar Lexicon",
       "description": "Theodia's grammar lexicon: for each Strong's number, every biblical occurrence grouped by grammatical form (from the MIB interlinear), with counts and a KJV-verse occurrence list, plus an AI-written overview of the word's grammatical usage.",
       "author": "Theodia Team",
       "tags": ["lexicon", "hebrew", "greek", "strongs", "grammar", "morphology", "generated"],

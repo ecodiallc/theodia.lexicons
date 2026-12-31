@@ -6,7 +6,7 @@
 | `lsj` | Liddell-Scott-Jones |
 | `thayer` | Thayer's Greek Lexicon |
 | `theodia` | Theodia |
-| `grammar` | Theodia Grammar |
+| `grammar` | Grammar Lexicon |
 
 ## Sources
 
