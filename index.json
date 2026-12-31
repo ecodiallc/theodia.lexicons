@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-18T00:00:00.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
   "packages": [
     {
       "id": "bdb",
@@ -49,6 +49,17 @@
       "tags": ["lexicon", "hebrew", "greek", "strongs", "generated"],
       "version": "1.1.0",
       "size": 15225136
+    },
+    {
+      "id": "grammar",
+      "type": "lexicon",
+      "path": "Grammar.lexicon.zip",
+      "name": "Grammar",
+      "description": "Theodia's grammar lexicon: for each Strong's number, every biblical occurrence grouped by grammatical form (from the MIB interlinear), with counts and a KJV-verse occurrence list, plus an AI-written overview of the word's grammatical usage.",
+      "author": "Theodia Team",
+      "tags": ["lexicon", "hebrew", "greek", "strongs", "grammar", "morphology", "generated"],
+      "version": "1.0.0",
+      "size": 25120913
     }
   ]
 }
